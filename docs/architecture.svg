@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-label="WebGate 架构示意图">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .h { font-family: 'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .sub { font: 13px 'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif; fill: #475569; }
+      .ip { font: 600 20px 'Consolas','SFMono-Regular','Menlo',monospace; fill: #2563eb; }
+      .mono { font: 600 12.5px 'Consolas','SFMono-Regular','Menlo',monospace; fill: #2563eb; }
+      .label { font: 600 14px 'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif; fill: #334155; }
+      .chip { font: 600 13px 'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif; fill: #166534; }
+      .pill { font: 600 15px 'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif; fill: #3730a3; }
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="944" height="384" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- 左侧：电脑 -->
+  <rect x="44" y="82" width="216" height="154" rx="16" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="64" y="124" class="h">电脑 / PC</text>
+  <text x="64" y="156" class="ip">192.168.10.2</text>
+  <text x="64" y="188" class="sub">Windows · Remote NDIS 网卡</text>
+  <text x="64" y="210" class="sub">无需安装任何客户端 / 驱动</text>
+
+  <!-- USB RNDIS 连接箭头 -->
+  <line x1="274" y1="159" x2="434" y2="159" stroke="#64748b" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="354" y="132" text-anchor="middle" class="label">USB RNDIS</text>
+  <text x="354" y="186" text-anchor="middle" class="mono">http://192.168.10.1</text>
+
+  <!-- 右侧：Air780EPM 模块 -->
+  <rect x="438" y="48" width="474" height="192" rx="18" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="462" y="88" class="h">Air780EPM · EC718PM</text>
+  <text x="462" y="114" class="sub">LuatOS V2058 103 · WebGate v1.1.0 本地固件</text>
+
+  <rect x="462" y="136" width="100" height="38" rx="10" fill="#dcfce7" stroke="#86efac"/>
+  <text x="512" y="160" text-anchor="middle" class="chip">本地 HTTP 页面</text>
+
+  <rect x="572" y="136" width="84" height="38" rx="10" fill="#dcfce7" stroke="#86efac"/>
+  <text x="614" y="160" text-anchor="middle" class="chip">短信收发</text>
+
+  <rect x="666" y="136" width="84" height="38" rx="10" fill="#dcfce7" stroke="#86efac"/>
+  <text x="708" y="160" text-anchor="middle" class="chip">状态面板</text>
+
+  <rect x="760" y="136" width="110" height="38" rx="10" fill="#dcfce7" stroke="#86efac"/>
+  <text x="815" y="160" text-anchor="middle" class="chip">4 路通知渠道</text>
+
+  <text x="462" y="212" class="sub">监听 0.0.0.0:80 · 页面与接口全部内置 · 无外部 CDN</text>
+
+  <!-- 4G / SIM -->
+  <line x1="668" y1="240" x2="668" y2="282" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="684" y="266" class="label">4G / SIM 数据网络</text>
+
+  <!-- 通知渠道 -->
+  <text x="668" y="302" text-anchor="middle" class="sub">新短信到达后异步推送至</text>
+
+  <rect x="426" y="316" width="112" height="44" rx="22" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="482" y="343" text-anchor="middle" class="pill">Bark</text>
+
+  <rect x="550" y="316" width="112" height="44" rx="22" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="606" y="343" text-anchor="middle" class="pill">飞书</text>
+
+  <rect x="674" y="316" width="112" height="44" rx="22" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="730" y="343" text-anchor="middle" class="pill">钉钉</text>
+
+  <rect x="798" y="316" width="112" height="44" rx="22" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="854" y="343" text-anchor="middle" class="pill">Telegram</text>
+</svg>

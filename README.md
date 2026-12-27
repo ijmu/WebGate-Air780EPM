@@ -12,16 +12,9 @@
 
 <br />
 
-```text
-┌──────────────────────┐       USB RNDIS        ┌─────────────────────────┐
-│ Windows / macOS / PC │ ◀──────────────────▶  │  Air780EPM (EC718PM)    │
-│ 192.168.10.2         │   http://192.168.10.1 │  WebGate 本地 HTTP 服务  │
-└──────────────────────┘                        │  SMS + 4 路通知 + 状态   │
-                                                └────────────┬────────────┘
-                                                             │ 4G / SIM
-                                                             ▼
-                                              Bark · 飞书 · 钉钉 · Telegram
-```
+<p align="center">
+  <img src="docs/architecture.svg" alt="WebGate 架构示意图：电脑通过 USB RNDIS 访问 Air780EPM 内置 Web 服务，4G/SIM 网络将短信推送到 Bark、飞书、钉钉、Telegram" width="92%">
+</p>
 
 <br />
 
