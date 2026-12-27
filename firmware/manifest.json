@@ -1,0 +1,15 @@
+{
+  "project": "WebGate",
+  "version": "1.1.0",
+  "files": {
+    "main": 1461,
+    "web_server": 3781,
+    "sms_store": 13699,
+    "net_info": 1979,
+    "web_ui": 21298
+  },
+  "luadb_bytes": 42448,
+  "script_bin_bytes": 65536,
+  "sha256": "eb6fcf03bf95da07ff7760053046bba4c222712fb3b8ae22895e8d89c4c33fa3",
+  "html_bytes": 21203
+}

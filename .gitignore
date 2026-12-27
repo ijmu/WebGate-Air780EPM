@@ -1,0 +1,18 @@
+# Build outputs
+build/
+*.pyc
+__pycache__/
+.venv/
+
+# Local secrets and device data
+config.lua
+config.json
+*.soc
+*.bin.tmp
+protected_*.bin
+logging_output.log
+flash_progress.log
+*.jsonl
+.env
+*.pem
+*.key
